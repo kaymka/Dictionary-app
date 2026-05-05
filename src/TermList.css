@@ -1,0 +1,33 @@
+.term-list {
+    /* Сбрасываем стандартные стили списка */
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    /* Описываем стили списка*/
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+@keyframes appearence {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.term-list__item {
+    animation: appearence 500ms;
+}
+
+.term-class__delete {
+    background-color: #ff9999;
+    border: none;
+    padding: 4px 8px;
+    border-radius: 4px;
+    width: fit-content;
+    cursor: pointer;
+    align-self: flex-end;
+}
